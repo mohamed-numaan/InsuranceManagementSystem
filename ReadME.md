@@ -1,5 +1,4 @@
-# WIPRO CAPSTONE PROJECT
-Insurance Policy Management System
+# INSURANCE POLICY MANAGEMENT AUTOMATION SYSTEM
 
 A comprehensive web-based **Insurance Policy Management System** built using **Spring Boot**, designed to manage insurance policies, user authentication, claims processing, and policy renewals efficiently.
 
